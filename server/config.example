@@ -1,0 +1,12 @@
+# Copy to server/.env.local. This example contains no secret.
+# Keep mock and zero paid calls for local verification.
+AHA_PROVIDER=mock
+DEEPSEEK_MODEL=deepseek-flash
+AHA_PROMPT_VERSION=alu-v0.4
+AHA_RESEARCH_CONTINUITY=research-continuity-v0.1
+AHA_CONTEXT_VERSION=contribution-context-v0.1
+AHA_GUARDRAIL_VERSION=contribution-guardrail-v0.1
+DEEPSEEK_API_KEY=
+AHA_MODEL_REQUEST_LIMIT=0
+AHA_MODEL_BUDGET_NANO_USD=90000000
+# Leave the optional provenance, opening and answer-seeking experiments unset.

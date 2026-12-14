@@ -1,0 +1,14 @@
+**
+!Dockerfile
+!mobile/
+!mobile/**
+!server/
+!server/**
+**/node_modules
+**/dist
+**/.expo
+**/.env*
+**/config.local*
+**/.*local*
+**/*.jsonl
+**/*.voice-seconds

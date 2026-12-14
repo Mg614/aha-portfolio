@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+.AppleDouble
+._*
+
+# 本地配置和密钥
+.env
+.env.*
+.envrc
+*.env
+*.env.*
+*.pem
+*.key
+secrets.*
+secrets/
+credentials.*
+credentials/
+
+# 本地研究资料和参与者数据
+data/
+research-data/
+participant-data/

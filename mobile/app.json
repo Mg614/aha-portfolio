@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Aha",
+    "slug": "aha",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "plugins": [
+      "expo-image",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Aha uses the microphone to transcribe your spoken draft before you send it.",
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-asset"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "1d14b84c-2e96-45d7-8c0c-f8fa59e91552"
+      }
+    },
+    "owner": "claire614",
+    "updates": {
+      "url": "https://u.expo.dev/1d14b84c-2e96-45d7-8c0c-f8fa59e91552"
+    },
+    "android": {
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "ios": {
+      "runtimeVersion": {
+        "policy": "appVersion"
+      }
+    }
+  }
+}

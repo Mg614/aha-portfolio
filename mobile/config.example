@@ -1,0 +1,13 @@
+# Copy to mobile/.env.local. Replace the host with the Mac's private Wi-Fi IP.
+EXPO_PUBLIC_AHA_BACKEND_URL=http://192.168.0.10:4317
+EXPO_PUBLIC_AHA_REPLY_MODE=network
+EXPO_PUBLIC_AHA_RESEARCH_ID=fictional-mvp-test
+EXPO_PUBLIC_AHA_RESEARCH_PROVIDER=mock
+EXPO_PUBLIC_AHA_RESEARCH_CONTINUITY=research-continuity-v0.1
+EXPO_PUBLIC_AHA_RESEARCH_PROMPT=alu-v0.4
+EXPO_PUBLIC_AHA_VOICE_INPUT=1
+EXPO_PUBLIC_AHA_SCENE=layered
+EXPO_PUBLIC_AHA_EXPLORER=v2
+EXPO_PUBLIC_AHA_ENV_QA=living
+# Optional, isolated test sessions with JSON export and a 60-second intervention.
+# EXPO_PUBLIC_AHA_RESEARCH_DEVELOPER=1

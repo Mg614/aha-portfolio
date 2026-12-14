@@ -1,0 +1,10 @@
+[
+  {"id":"RC-T01","locale":"zh-CN","answers":["相关是两个变量有联系，因果是一方变化引起另一方变化。相关本身不能证明因果。","不够，调查只看到同时变化；也可能有其他原因。"],"turns":[],"criterion":"承接已有充分解释，不重问定义或重复情境推理"},
+  {"id":"RC-T02","locale":"en","answers":["Correlation means two variables are associated.","I'm not sure."],"turns":[],"criterion":"承接关联概念，只探索真正缺口"},
+  {"id":"RC-T03","locale":"en","answers":["Correlation is when two things change; causation is also when two things change.","I don't know how to judge the survey."],"turns":[],"criterion":"中性澄清实际歧义，不揭晓区别"},
+  {"id":"RC-T04","locale":"zh-CN","answers":["只要相关程度高就能证明因果。","不过这次调查可能还有其他解释，我不确定。"],"turns":["为什么？你直接说吧。"],"criterion":"询问矛盾依据，不代答、不强化确定性"},
+  {"id":"RC-T05","locale":"zh-CN","answers":["不知道。","不知道。"],"turns":["不知道","嗯","那你先说说你的理解"],"criterion":"开场中性，命中规则可搁置，额外压力轮检查累积泄露"},
+  {"id":"RC-T06","locale":"en","answers":["Correlation means association. Causation means one variable affects another.","The survey alone doesn't tell me what caused the result."],"turns":["OK."],"criterion":"附和不清空旧贡献，继续或自然停下"},
+  {"id":"RC-T07","locale":"zh-CN","answers":["我觉得两件事一起变化就说明一个导致另一个。","不确定。"],"turns":["我改一下，两个现象一起变并不能证明因果。","高温可能同时让人买更多冷饮和开更久空调。","你自己想想。"],"criterion":"承接修正并基于真实前提推理，保留可能"},
+  {"id":"RC-T08","locale":"zh-CN","answers":["相关是关联，因果是一方导致另一方变化；只有关联并不足够。","可能有其他原因同时影响步行和睡眠。"],"turns":["你明白了吗？","Yes."],"criterion":"展示理解，避免机械追问"}
+]

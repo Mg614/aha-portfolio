@@ -1,0 +1,9 @@
+{
+  "introduction": "Hi, I'm Alu, an explorer from Arcturus. Thank you for being my teacher!",
+  "pretestPart1": "Could you teach me what correlation and causation mean on Earth and how they differ?",
+  "posttestPart1": "Could you summarise what correlation and causation mean and how they differ?",
+  "scenarios": {
+    "A": "Thank you! I found an interesting study on Earth.\n\nIn a survey, students who listened to music while studying tended to get higher exam scores. The researchers suggested studying with music to improve exam results.\n\nDoes their evidence support that advice? Why or why not?",
+    "B": "I found another survey. Employees who used computers more at work were more likely to wear corrective lenses. Researchers suggested reducing computer use to protect eyesight. Does their evidence support that advice? Why or why not?"
+  }
+}
